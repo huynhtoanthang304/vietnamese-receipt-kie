@@ -1,0 +1,8 @@
+| Run | Model | Mode | Samples | Raw N | Raw JSON (%) | Raw Schema (%) | Cost digit N | Cost digit EM (%) | Parse Success (%) | Avg Sim (%) | Avg CER (%) | Exact Match (%) | All Fields EM (%) | TOTAL_COST Norm EM (%) | SELLER Sim (%) | ADDRESS Sim (%) | TIMESTAMP Sim (%) | TOTAL_COST Sim (%) | Latency (s/img) | Inference Peak VRAM (GB) | Train Peak VRAM (GB) |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| qwen3_8b_fair768_finetuned | Qwen3-VL-8B | QLoRA Finetuned | 116 | 116 | 100.0 | 100.0 | 95 | 86.32 | 100.0 | 86.89 | 22.56 | 52.8 | 5.17 | 75.0 | 91.48 | 92.62 | 85.14 | 78.33 | 5.601 | 10.25 | 12.85 |
+| qwen3_4b_fair768_finetuned | Qwen3-VL-4B | QLoRA Finetuned | 116 | 116 | 100.0 | 100.0 | 95 | 83.16 | 100.0 | 85.38 | 23.96 | 49.35 | 4.31 | 72.41 | 89.82 | 92.09 | 84.17 | 75.42 | 3.733 | 4.82 | 11.45 |
+| qwen25_7b_fair768_finetuned | Qwen2.5-VL-7B | QLoRA Finetuned | 116 | 116 | 100.0 | 100.0 | 95 | 84.21 | 100.0 | 85.31 | 24.51 | 48.92 | 2.59 | 74.14 | 88.64 | 91.23 | 84.27 | 77.09 | 5.464 | 8.34 | 12.27 |
+| qwen25_7b_fair768_zeroshot | Qwen2.5-VL-7B | Zero-shot | 116 | 116 | 0.0 | 0.0 | 95 | 82.11 | 100.0 | 61.57 | 46.39 | 19.18 | 0.0 | 71.55 | 83.29 | 78.02 | 56.44 | 28.51 | 5.446 | 8.02 |  |
+| qwen3_8b_fair768_zeroshot | Qwen3-VL-8B | Zero-shot | 116 | 116 | 100.0 | 4.31 | 95 | 72.63 | 100.0 | 60.21 | 46.74 | 19.4 | 0.0 | 62.07 | 83.02 | 80.58 | 54.32 | 22.92 | 4.964 | 9.93 |  |
+| qwen3_4b_fair768_zeroshot | Qwen3-VL-4B | Zero-shot | 116 | 116 | 100.0 | 56.9 | 95 | 62.11 | 100.0 | 56.68 | 49.34 | 15.09 | 0.0 | 52.59 | 80.79 | 72.79 | 50.41 | 22.71 | 3.119 | 4.58 |  |

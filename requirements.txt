@@ -1,0 +1,14 @@
+# Core data processing, evaluation, plotting, and demo dependencies (CPU / local dev)
+# Note: GPU training packages (unsloth, bitsandbytes, trl, peft, accelerate, transformers)
+# are installed directly inside notebooks/02_train_and_eval_colab.ipynb for Colab Pro (L4 / A100).
+
+kagglehub>=0.3.0
+pandas>=2.0.0
+numpy>=1.24.0
+pillow>=10.0.0
+scikit-learn>=1.3.0
+matplotlib>=3.7.0
+seaborn>=0.13.0
+tqdm>=4.66.0
+gradio>=4.40.0
+huggingface-hub>=0.24.0

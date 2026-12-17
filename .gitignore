@@ -1,0 +1,42 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Dataset
+data/
+
+# Model weights
+*.safetensors
+*.pt
+*.pth
+*.bin
+checkpoints/
+wandb/
+
+# Outputs - only keep benchmark reports and charts
+outputs/*
+!outputs/benchmark_review.csv
+!outputs/benchmark_review.md
+!outputs/charts_review/
+
+# Archives
+*.zip
+*.rar
+
+# Logs
+*.log
+
+# Secrets
+.env
+.env.*
+
+# IDE
+.vscode/
+.idea/
